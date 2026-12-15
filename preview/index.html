@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'">
+  <title>Turbowarp-SB3-2-APK-Buider-By-REDRED-15</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="menu-bar">
+    <div class="main-menu">
+      <img class="menu-logo" src="tw-logo.svg" alt="" />
+
+      <div class="menu-bar-item hoverable" data-menu="file">
+        文件
+        <svg class="caret" viewBox="0 0 10 6" aria-hidden="true"><path d="M0 0l5 6 5-6z" fill="currentColor"/></svg>
+        <div class="menu-dropdown">
+          <button class="menu-dropdown-item" data-action="pick-sb3">
+            打开作品<span class="shortcut">Ctrl+O</span>
+          </button>
+          <button class="menu-dropdown-item" data-action="pick-icon">
+            设置图标<span class="shortcut">Ctrl+I</span>
+          </button>
+          <button class="menu-dropdown-item" data-action="pick-output">
+            选择输出目录
+          </button>
+          <div class="menu-divider"></div>
+          <button class="menu-dropdown-item" data-action="open-out" disabled>
+            打开输出目录<span class="shortcut">Ctrl+Shift+O</span>
+          </button>
+          <div class="menu-divider"></div>
+          <button class="menu-dropdown-item" data-action="quit">
+            退出<span class="shortcut">Alt+F4</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="menu-bar-item hoverable" data-menu="edit">
+        编辑
+        <svg class="caret" viewBox="0 0 10 6" aria-hidden="true"><path d="M0 0l5 6 5-6z" fill="currentColor"/></svg>
+        <div class="menu-dropdown">
+          <button class="menu-dropdown-item" data-action="clear-log">
+            清空日志
+          </button>
+          <button class="menu-dropdown-item" data-action="reset">
+            重置表单
+          </button>
+        </div>
+      </div>
+
+      <div class="menu-bar-item hoverable" data-menu="view">
+        视图
+        <svg class="caret" viewBox="0 0 10 6" aria-hidden="true"><path d="M0 0l5 6 5-6z" fill="currentColor"/></svg>
+        <div class="menu-dropdown">
+          <button class="menu-dropdown-item" data-action="reload">
+            重新加载<span class="shortcut">Ctrl+R</span>
+          </button>
+          <button class="menu-dropdown-item" data-action="devtools">
+            开发者工具<span class="shortcut">F12</span>
+          </button>
+          <div class="menu-divider"></div>
+          <button class="menu-dropdown-item" data-action="fullscreen">
+            全屏<span class="shortcut">F11</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="menu-bar-item hoverable" data-menu="help">
+        帮助
+        <svg class="caret" viewBox="0 0 10 6" aria-hidden="true"><path d="M0 0l5 6 5-6z" fill="currentColor"/></svg>
+        <div class="menu-dropdown">
+          <button class="menu-dropdown-item" data-action="toolchain-folder">
+            打开工具链目录
+          </button>
+          <button class="menu-dropdown-item" data-action="about">
+            关于
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-center">
+      <div class="project-title" id="projectTitle" title="当前作品">未选择作品</div>
+    </div>
+
+    <div class="menu-right">
+      <label class="menu-bar-item hoverable advanced-toggle">
+        <input id="advanced" type="checkbox" />
+        <span>高级设置</span>
+      </label>
+    </div>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2 class="card-title">作品</h2>
+
+      <div class="field">
+        <label for="sb3">作品文件</label>
+        <div class="field-input">
+          <input id="sb3" type="text" readonly placeholder="选择一个 .sb3 文件" />
+          <button id="pickSb3" class="btn">浏览</button>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="appName">应用名称</label>
+        <div class="field-input">
+          <input id="appName" type="text" value="My Project" maxlength="30" />
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="icon">应用图标</label>
+        <div class="field-input">
+          <input id="icon" type="text" readonly placeholder="默认使用内置图标" />
+          <button id="pickIcon" class="btn">浏览</button>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="stagePreset">舞台尺寸</label>
+        <div class="field-input">
+          <select id="stagePreset">
+            <option value="480x360">480 × 360 · 标准 4:3</option>
+            <option value="640x360">640 × 360 · 16:9 宽屏</option>
+            <option value="360x640">360 × 640 · 竖屏手机</option>
+            <option value="720x1280">720 × 1280 · 竖屏高清</option>
+            <option value="1080x1920">1080 × 1920 · 竖屏全高清</option>
+            <option value="custom">自定义…</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="field" id="customSizeRow" hidden>
+        <label>自定义尺寸</label>
+        <div class="field-input size-inputs">
+          <input id="stageW" type="number" min="1" max="4096" value="480" />
+          <span class="mul">×</span>
+          <input id="stageH" type="number" min="1" max="4096" value="360" />
+          <span class="hint">1 – 4096</span>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="output">输出目录</label>
+        <div class="field-input">
+          <input id="output" type="text" readonly placeholder="默认为作品所在目录" />
+          <button id="pickOutput" class="btn">浏览</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="card addons-card" id="addonsCard" hidden>
+      <div class="card-head">
+        <h2 class="card-title">播放器插件</h2>
+        <span class="card-hint">署名归各原作者</span>
+        <button id="addonsNone" class="btn btn-text">全不选</button>
+      </div>
+      <div class="addons-list" id="addonsList">
+        <div class="addons-empty">加载中…</div>
+      </div>
+    </section>
+
+    <section class="card action-card">
+      <div class="action-row">
+        <button id="build" class="btn btn-primary">开始打包</button>
+        <button id="openOut" class="btn" disabled>打开输出目录</button>
+        <span id="stage" class="status-text">就绪</span>
+      </div>
+
+      <div id="envWarn" class="alert alert-warn" hidden></div>
+
+      <div id="setupPanel" class="alert alert-info" hidden>
+        <div class="alert-title">首次使用需要准备构建环境</div>
+        <div class="alert-body">
+          需要下载 JDK 17 和 Android SDK，约 700 MB。只需下载一次，之后可直接打包。
+        </div>
+        <div class="progress" id="setupBar" hidden>
+          <div class="progress-fill" id="setupBarFill"></div>
+        </div>
+        <div class="alert-actions">
+          <button id="installEnv" class="btn btn-primary btn-small">下载并安装</button>
+          <button id="openToolchain" class="btn btn-text btn-small">安装位置</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="card log-card">
+      <div class="log-head">
+        <span>日志</span>
+        <button id="clearLog" class="btn btn-text btn-small">清空</button>
+      </div>
+      <pre id="log"></pre>
+    </section>
+  </main>
+
+  <script src="preview-shim.js"></script>
+  <script src="renderer.js"></script>
+</body>
+</html>

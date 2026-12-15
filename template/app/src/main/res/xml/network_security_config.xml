@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- 只放行本机回环的明文 HTTP：静态资源服务跑在 127.0.0.1 上，
+         Android 9+ 默认禁止所有明文流量，这里单独给回环地址开白名单。 -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="false">127.0.0.1</domain>
+        <domain includeSubdomains="false">localhost</domain>
+    </domain-config>
+</network-security-config>

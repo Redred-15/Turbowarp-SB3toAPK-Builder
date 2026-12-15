@@ -1,0 +1,2226 @@
+[
+  {
+    "id": "2d-color-picker",
+    "name": "2D color picker",
+    "description": "Replaces saturation and brightness sliders in the costume editor with a 2D color picker. Hold Shift while dragging the cursor to change the values on a single axis.",
+    "editorOnly": true,
+    "credits": [
+      {
+        "name": "Ucrash"
+      }
+    ],
+    "tags": [],
+    "settings": [],
+    "hasUserstyle": true,
+    "hasIcon": false
+  },
+  {
+    "id": "zebra-striping",
+    "name": "Alternating nested block colors",
+    "description": "Makes blocks of the same category alternate between lighter and darker shades when nested inside each other. This is also known as zebra striping.",
+    "editorOnly": true,
+    "credits": [
+      {
+        "name": "CST1229",
+        "link": "https://scratch.mit.edu/users/CST1229/"
+      },
+      {
+        "name": "GarboMuffin"
+      },
+      {
+        "name": "TheColaber",
+        "link": "https://scratch.mit.edu/users/thecolaber"
+      }
+    ],
+    "tags": [],
+    "settings": [
+      {
+        "id": "shade",
+        "name": "Shade",
+        "type": "select"
+      },
+      {
+        "id": "intensity",
+        "name": "Intensity (0-100%)",
+        "type": "integer"
+      }
+    ],
+    "hasUserstyle": true,
+    "hasIcon": false
+  },
+  {
+    "id": "number-pad",
+    "name": "Always show number pad",
+    "description": "Show Scratch's virtual number pad when editing number fields in blocks on all devices, instead of only touchscreen devices.",
+    "editorOnly": true,
+    "credits": [
+      {
+        "name": "GarboMuffin"
+      }
+    ],
+    "tags": [],
+    "settings": [],
+    "hasUserstyle": false,
+    "hasIcon": false
+  },
+  {
+    "id": "editor-number-arrow-keys",
+    "name": "Arrow key incrementation in editor",
+    "description": "Use the up and down arrow keys to increase or decrease number values in numeric input fields such as those in blocks or the sprite properties area.",
+    "editorOnly": true,
+    "credits": [
+      {
+        "name": "mybearworld",
+        "link": "https://scratch.mit.edu/users/mybearworld/"
+      },
+      {
+        "name": "World_Languages"
+      }
+    ],
+    "tags": [
+      "recommended"
+    ],
+    "settings": [
+      {
+        "id": "regular",
+        "name": "Change on regular key press",
+        "type": "select"
+      },
+      {
+        "id": "regularCustom",
+        "name": "Change on regular key press",
+        "type": "untranslated"
+      },
+      {
+        "id": "shift",
+        "name": "Change on Shift+Key",
+        "type": "select"
+      },
+      {
+        "id": "shiftCustom",
+        "name": "Change on Shift+Key",
+        "type": "untranslated"
+      },
+      {
+        "id": "alt",
+        "name": "Change on Alt+Key",
+        "type": "select"
+      },
+      {
+        "id": "altCustom",
+        "name": "Change on Alt+Key",
+        "type": "untranslated"
+      },
+      {
+        "id": "useCustom",
+        "name": "Use custom values",
+        "type": "boolean"
+      }
+    ],
+    "hasUserstyle": false,
+    "hasIcon": false
+  },
+  {
+    "id": "hide-flyout",
+    "name": "Auto-hiding block palette",
+    "description": "Hides the block palette unless you're hovering over it. Click the lock icon to lock it in place temporarily. Or use the \"category click\" mode to show/hide it when you click a block category.",
+    "editorOnly": true,
+    "credits": [
+      {
+        "name": "TheColaber",
+        "link": "https://scratch.mit.edu/users/TheColaber/"
+      },
+      {
+        "name": "Maximouse",
+        "link": "https://scratch.mit.edu/users/Maximouse/"
+      }
+    ],
+    "tags": [
+      "recommended"
+    ],
+    "settings": [
+      {
+        "id": "toggle",
+        "name": "Toggle on...",
+        "type": "select"
+      },
+      {
+        "id": "speed",
+        "name": "Animation speed",
+        "type": "select"
+      },
+      {
+        "id": "lockLoad",
+        "name": "Open by default",
+        "type": "boolean"
+      }
+    ],
+    "hasUserstyle": true,
+    "hasIcon": false
+  },
+  {
+    "id": "load-extensions",
+    "name": "Automatically add extensions",
+    "description": "Auto-shows music, pen, and other extensions in the block category menu in the editor.",
+    "editorOnly": true,
+    "credits": [],
+    "tags": [],
+    "settings": [
+      {
+        "id": "music",
+        "name": "Music",
+        "type": "boolean"
+      },
+      {
+        "id": "pen",
+        "name": "Pen",
+        "type": "boolean"
+      },
+      {
+        "id": "text2speech",
+        "name": "Text to Speech",
+        "type": "boolean"
+      },
+      {
+        "id": "translate",
+        "name": "Translate",
+        "type": "boolean"
+      }
+    ],
+    "hasUserstyle": false,
+    "hasIcon": false
+  },
+  {
+    "id": "bitmap-copy",
+    "name": "Bitmap images copying",
+    "description": "Allows you to copy a bitmap image from the costume editor into the system clipboard, so that you can paste it in other websites or software.",
+    "editorOnly": true,
+    "credits": [],
+    "tags": [],
+    "settings": [],
+    "hasUserstyle": false,
+    "hasIcon": false
+  },
+  {
+    "id": "block-count",
+    "name": "Block count",
+    "description": "Shows the total number of blocks in a project in the editor menu bar. Previously part of \"sprite and script count\".",
+    "editorOnly": true,
+    "credits": [
+      {
+        "name": "TheColaber",
+        "link": "https://scratch.mit.edu/users/TheColaber/"
+      }
+    ],
+    "tags": [],
+    "settings": [],
+    "hasUserstyle": false,
+    "hasIcon": false
+  },
+  {
+    "id": "editor-searchable-dropdowns",
+    "name": "Block dropdown search",
+    "description": "Allows you to search the options in block dropdowns.",
+    "editorOnly": true,
+    "credits": [
+      {
+        "name": "GarboMuffin"
+      }
+    ],
+    "tags": [
+      "recommended"
+    ],
+    "settings": [],
+    "hasUserstyle": true,
+    "hasIcon": false
+  },
+  {
+    "id": "block-palette-icons",
+    "name": "Block palette category icons",
+    "description": "Adds icons inside the colored circles that identify block categories.",
+    "editorOnly": true,
+    "credits": [
+      {
+        "name": "--Explosion--",
+        "link": "https://scratch.mit.edu/users/--Explosion--/"
+      },
+      {
+        "name": "RedGuy7",
+        "link": "https://scratch.mit.edu/users/RedGuy7/"
+      }
+    ],
+    "tags": [
+      "theme"
+    ],
+    "settings": [],
+    "hasUserstyle": true,
+    "hasIcon": false
+  },
+  {
+    "id": "block-switching",
+    "name": "Block switching",
+    "description": "Right click on a block to switch it to a related block.",
+    "editorOnly": true,
+    "credits": [
+      {
+        "name": "GarboMuffin"
+      },
+      {
+        "name": "pufferfish101007",
+        "link": "https://scratch.mit.edu/users/pufferfish101007/"
+      }
+    ],
+    "tags": [
+      "recommended"
+    ],
+    "settings": [
+      {
+        "id": "motion",
+        "name": "Motion blocks",
+        "type": "boolean"
+      },
+      {
+        "id": "looks",
+        "name": "Looks blocks",
+        "type": "boolean"
+      },
+      {
+        "id": "sound",
+        "name": "Sound blocks",
+        "type": "boolean"
+      },
+      {
+        "id": "event",
+        "name": "Event blocks",
+        "type": "boolean"
+      },
+      {
+        "id": "control",
+        "name": "Control blocks",
+        "type": "boolean"
+      },
+      {
+        "id": "operator",
+        "name": "Operator blocks",
+        "type": "boolean"
+      },
+      {
+        "id": "sensing",
+        "name": "Sensing blocks",
+        "type": "boolean"
+      },
+      {
+        "id": "data",
+        "name": "Data blocks",
+        "type": "boolean"
+      },
+      {
+        "id": "extension",
+        "name": "Extension blocks",
+        "type": "boolean"
+      },
+      {
+        "id": "sa",
+        "name": "Addon blocks",
+        "type": "boolean"
+      },
+      {
+        "id": "customargs",
+        "name": "Custom block parameters",
+        "type": "boolean"
+      },
+      {
+        "id": "customargsmode",
+        "name": "Shown custom block parameters options",
+        "type": "select"
+      },
+      {
+        "id": "noop",
+        "name": "Show option to change block to self",
+        "type": "boolean"
+      }
+    ],
+    "hasUserstyle": false,
+    "hasIcon": false
+  },
+  {
+    "id": "transparent-orphans",
+    "name": "Block transparency",
+    "description": "Adjust the transparency for blocks in the editor, with separate options for orphaned blocks (those without a hat block at the top) and blocks that are being dragged.",
+    "editorOnly": true,
+    "credits": [
+      {
+        "name": "ErrorGamer2000",
+        "link": "https://scratch.mit.edu/users/ErrorGamer2000/"
+      },
+      {
+        "name": "GarboMuffin"
+      }
+    ],
+    "tags": [],
+    "settings": [
+      {
+        "id": "block",
+        "name": "Block transparency (%)",
+        "type": "integer"
+      },
+      {
+        "id": "orphan",
+        "name": "Orphaned transparency (%)",
+        "type": "integer"
+      },
+      {
+        "id": "dragged",
+        "name": "Dragged transparency (%)",
+        "type": "integer"
+      }
+    ],
+    "hasUserstyle": true,
+    "hasIcon": false
+  },
+  {
+    "id": "cat-blocks",
+    "name": "Cat blocks",
+    "description": "Brings back editor cat hat blocks that were first introduced for April Fools' Day 2020.",
+    "editorOnly": true,
+    "credits": [
+      {
+        "name": "TheColaber",
+        "link": "https://scratch.mit.edu/users/TheColaber/"
+      },
+      {
+        "name": "GarboMuffin"
+      }
+    ],
+    "tags": [
+      "theme"
+    ],
+    "settings": [
+      {
+        "id": "watch",
+        "name": "Watch mouse cursor",
+        "type": "boolean"
+      }
+    ],
+    "hasUserstyle": false,
+    "hasIcon": false
+  },
+  {
+    "id": "clones",
+    "name": "Clone counter",
+    "description": "Adds a counter above the stage in the editor which shows the total amount of clones.",
+    "editorOnly": true,
+    "credits": [
+      {
+        "name": "Jeffalo"
+      },
+      {
+        "name": "OregSam",
+        "link": "https://scratch.mit.edu/users/simiagain/"
+      },
+      {
+        "name": "DNin01"
+      }
+    ],
+    "tags": [
+      "recommended"
+    ],
+    "settings": [
+      {
+        "id": "projectpage",
+        "name": "Show on project page",
+        "type": "boolean"
+      },
+      {
+        "id": "showicononly",
+        "name": "Show icon only",
+        "type": "boolean"
+      }
+    ],
+    "hasUserstyle": true,
+    "hasIcon": false
+  },
+  {
+    "id": "sprite-properties",
+    "name": "Collapsing sprite properties",
+    "description": "Hides the sprite properties panel by default, like in Scratch 2.0. Use the info button on the currently selected sprite or double-click a sprite to show the properties panel again. To re-hide it, use the collapse button in the properties panel or double-click a sprite.",
+    "editorOnly": true,
+    "credits": [
+      {
+        "name": "lisa_wolfgang",
+        "link": "https://scratch.mit.edu/users/lisa_wolfgang/"
+      }
+    ],
+    "tags": [
+      "recommended"
+    ],
+    "settings": [
+      {
+        "id": "autoCollapse",
+        "name": "Automatically collapse when mouse leaves sprite panel",
+        "type": "boolean"
+      },
+      {
+        "id": "hideByDefault",
+        "name": "Collapse panel by default",
+        "type": "boolean"
+      },
+      {
+        "id": "transitionDuration",
+        "name": "Animation speed",
+        "type": "select"
+      }
+    ],
+    "hasUserstyle": true,
+    "hasIcon": false
+  },
+  {
+    "id": "editor-colored-context-menus",
+    "name": "Colored context menus",
+    "description": "Makes block right click context menus colorful.",
+    "editorOnly": true,
+    "credits": [
+      {
+        "name": "GarboMuffin"
+      }
+    ],
+    "tags": [
+      "theme"
+    ],
+    "settings": [],
+    "hasUserstyle": true,
+    "hasIcon": false
+  },
+  {
+    "id": "editor-compact",
+    "name": "Compact editor",
+    "description": "Decreases the size of buttons, input fields, the menu bar, and other elements in the editor, making more space for components such as the code area, the costume editor, and costume previews, as was the case in Scratch 2.0.",
+    "editorOnly": true,
+    "credits": [
+      {
+        "name": "lisa_wolfgang",
+        "link": "https://scratch.mit.edu/users/lisa_wolfgang/"
+      },
+      {
+        "name": "Maximouse",
+        "link": "https://scratch.mit.edu/users/Maximouse/"
+      }
+    ],
+    "tags": [
+      "theme",
+      "beta"
+    ],
+    "settings": [
+      {
+        "id": "hideLabels",
+        "name": "Hide button labels in costume and sound editor",
+        "type": "boolean"
+      }
+    ],
+    "hasUserstyle": true,
+    "hasIcon": false
+  },
+  {
+    "id": "copy-reporter",
+    "name": "Copy reporter values",
+    "description": "Adds the option to copy values displayed by variable monitors (from the right click context menu) and block reporter balloons.",
+    "editorOnly": true,
+    "credits": [
+      {
+        "name": "TheKodeToad"
+      }
+    ],
+    "tags": [],
+    "settings": [],
+    "hasUserstyle": true,
+    "hasIcon": false
+  },
+  {
+    "id": "paint-snap",
+    "name": "Costume editor snapping",
+    "description": "Snap objects in the costume editor to bounding boxes and vector nodes.",
+    "editorOnly": false,
+    "credits": [],
+    "tags": [],
+    "settings": [
+      {
+        "id": "enable-default",
+        "name": "Enable by default",
+        "type": "boolean"
+      },
+      {
+        "id": "guide-color",
+        "name": "Snapping guide color",
+        "type": "color"
+      },
+      {
+        "id": "pageCenter",
+        "name": "Snap to page center",
+        "type": "boolean"
+      },
+      {
+        "id": "pageAxes",
+        "name": "Snap to page x and y axes",
+        "type": "boolean"
+      },
+      {
+        "id": "pageEdges",
+        "name": "Snap to page edges",
+        "type": "boolean"
+      },
+      {
+        "id": "pageCorners",
+        "name": "Snap to page corners",
+        "type": "boolean"
+      },
+      {
+        "id": "objectEdges",
+        "name": "Snap to object edges",
+        "type": "boolean"
+      },
+      {
+        "id": "objectCenters",
+        "name": "Snap to object centers",
+        "type": "boolean"
+      },
+      {
+        "id": "objectMidlines",
+        "name": "Snap to object midlines",
+        "type": "boolean"
+      },
+      {
+        "id": "objectCorners",
+        "name": "Snap to object corners",
+        "type": "boolean"
+      },
+      {
+        "id": "boxCenter",
+        "name": "Snap from selection box center",
+        "type": "boolean"
+      },
+      {
+        "id": "boxCorners",
+        "name": "Snap from selection box corners",
+        "type": "boolean"
+      },
+      {
+        "id": "boxEdgeMids",
+        "name": "Snap from selection box edge midpoints",
+        "type": "boolean"
+      },
+      {
+        "id": "threshold",
+        "name": "Snapping distance",
+        "type": "positive_integer"
+      }
+    ],
+    "hasUserstyle": true,
+    "hasIcon": false
+  },
+  {
+    "id": "editor-theme3",
+    "name": "Customizable block colors",
+    "description": "Edit block colors for each category in the editor.",
+    "editorOnly": true,
+    "credits": [
+      {
+        "name": "NitroCipher/ZenithRogue"
+      },
+      {
+        "name": "TheColaber",
+        "link": "https://scratch.mit.edu/users/TheColaber/"
+      },
+      {
+        "name": "DNin01"
+      }
+    ],
+    "tags": [
+      "theme"
+    ],
+    "settings": [
+      {
+        "id": "motion-color",
+        "name": "motion",
+        "type": "color"
+      },
+      {
+        "id": "looks-color",
+        "name": "looks",
+        "type": "color"
+      },
+      {
+        "id": "sounds-color",
+        "name": "sounds",
+        "type": "color"
+      },
+      {
+        "id": "events-color",
+        "name": "events",
+        "type": "color"
+      },
+      {
+        "id": "control-color",
+        "name": "control",
+        "type": "color"
+      },
+      {
+        "id": "sensing-color",
+        "name": "sensing",
+        "type": "color"
+      },
+      {
+        "id": "operators-color",
+        "name": "operators",
+        "type": "color"
+      },
+      {
+        "id": "data-color",
+        "name": "variables",
+        "type": "color"
+      },
+      {
+        "id": "data-lists-color",
+        "name": "lists",
+        "type": "color"
+      },
+      {
+        "id": "custom-color",
+        "name": "custom",
+        "type": "color"
+      },
+      {
+        "id": "Pen-color",
+        "name": "extensions",
+        "type": "color"
+      },
+      {
+        "id": "sa-color",
+        "name": "Addon blocks",
+        "type": "color"
+      },
+      {
+        "id": "input-color",
+        "name": "Block inputs",
+        "type": "color"
+      },
+      {
+        "id": "comment-color",
+        "name": "Comments",
+        "type": "color"
+      },
+      {
+        "id": "text",
+        "name": "Text color",
+        "type": "select"
+      }
+    ],
+    "hasUserstyle": true,
+    "hasIcon": false
+  },
+  {
+    "id": "custom-block-shape",
+    "name": "Customizable block shape",
+    "description": "Adjust the padding, corner radius, and notch height of blocks.",
+    "editorOnly": true,
+    "credits": [
+      {
+        "name": "SheepTester",
+        "link": "https://scratch.mit.edu/users/Sheep_maker/"
+      },
+      {
+        "name": "lisa_wolfgang",
+        "link": "https://scratch.mit.edu/users/lisa_wolfgang/"
+      },
+      {
+        "name": "GarboMuffin",
+        "link": "https://scratch.mit.edu/users/GarboMuffin/"
+      }
+    ],
+    "tags": [
+      "theme"
+    ],
+    "settings": [
+      {
+        "id": "paddingSize",
+        "name": "Padding size (50-200%)",
+        "type": "integer"
+      },
+      {
+        "id": "cornerSize",
+        "name": "Corner size (0-300%)",
+        "type": "integer"
+      },
+      {
+        "id": "notchSize",
+        "name": "Notch height (0-150%)",
+        "type": "integer"
+      }
+    ],
+    "hasUserstyle": false,
+    "hasIcon": false
+  },
+  {
+    "id": "custom-block-text",
+    "name": "Customizable block text style",
+    "description": "Lets you customize the style of text on blocks, including adjusting the size, using bold text, or adding a shadow.",
+    "editorOnly": false,
+    "credits": [
+      {
+        "name": "Secret-chest"
+      },
+      {
+        "name": "_nix",
+        "link": "https://scratch.mit.edu/users/_nix/"
+      },
+      {
+        "name": "DNin01"
+      }
+    ],
+    "tags": [
+      "theme"
+    ],
+    "settings": [
+      {
+        "id": "size",
+        "name": "Text size (%)",
+        "type": "integer"
+      },
+      {
+        "id": "bold",
+        "name": "Bold text",
+        "type": "boolean"
+      },
+      {
+        "id": "shadow",
+        "name": "Shadow under text",
+        "type": "boolean"
+      }
+    ],
+    "hasUserstyle": false,
+    "hasIcon": false
+  },
+  {
+    "id": "custom-zoom",
+    "name": "Customizable code area zoom",
+    "description": "Choose custom settings for the minimum, maximum, speed, and start size of the zoom of scripts in the code area, and autohide the controls.",
+    "editorOnly": true,
+    "credits": [
+      {
+        "name": "ErrorGamer2000",
+        "link": "https://scratch.mit.edu/users/ErrorGamer2000/"
+      }
+    ],
+    "tags": [],
+    "settings": [
+      {
+        "id": "maxZoom",
+        "name": "Maximum Zoom (100-500%)",
+        "type": "integer"
+      },
+      {
+        "id": "minZoom",
+        "name": "Minimum Zoom (1-100%)",
+        "type": "integer"
+      },
+      {
+        "id": "startZoom",
+        "name": "Start Zoom (50-500%)",
+        "type": "integer"
+      },
+      {
+        "id": "zoomSpeed",
+        "name": "Zoom Speed (50-200%)",
+        "type": "integer"
+      },
+      {
+        "id": "autohide",
+        "name": "Autohide Zoom Controls",
+        "type": "boolean"
+      },
+      {
+        "id": "speed",
+        "name": "Autohide Animation Speed",
+        "type": "select"
+      }
+    ],
+    "hasUserstyle": true,
+    "hasIcon": false
+  },
+  {
+    "id": "default-costume-editor-color",
+    "name": "Customizable default costume editor colors",
+    "description": "Changes the default colors and outline size used by the costume editor.",
+    "editorOnly": true,
+    "credits": [
+      {
+        "name": "GarboMuffin"
+      }
+    ],
+    "tags": [],
+    "settings": [
+      {
+        "id": "fill",
+        "name": "Default fill color",
+        "type": "color"
+      },
+      {
+        "id": "stroke",
+        "name": "Default outline color",
+        "type": "color"
+      },
+      {
+        "id": "strokeSize",
+        "name": "Default outline size",
+        "type": "integer"
+      },
+      {
+        "id": "persistence",
+        "name": "Use previous color instead of resetting after switching tools",
+        "type": "boolean"
+      }
+    ],
+    "hasUserstyle": false,
+    "hasIcon": false
+  },
+  {
+    "id": "custom-menu-bar",
+    "name": "Customizable editor menu bar",
+    "description": "Allows you to hide specific editor menu bar items or remove their labels or icons.",
+    "editorOnly": false,
+    "credits": [
+      {
+        "name": "philipp2007"
+      },
+      {
+        "name": "CST1229",
+        "link": "https://scratch.mit.edu/users/CST1229/"
+      },
+      {
+        "name": "lisa_wolfgang",
+        "link": "https://scratch.mit.edu/users/lisa_wolfgang/"
+      }
+    ],
+    "tags": [],
+    "settings": [
+      {
+        "id": "menu-labels",
+        "name": "Show menu...",
+        "type": "select"
+      }
+    ],
+    "hasUserstyle": true,
+    "hasIcon": false
+  },
+  {
+    "id": "initialise-sprite-position",
+    "name": "Customizable new sprite position",
+    "description": "Change where newly created sprites are placed on the stage.",
+    "editorOnly": true,
+    "credits": [
+      {
+        "name": "pufferfish101007",
+        "link": "https://scratch.mit.edu/users/pufferfish101007/"
+      }
+    ],
+    "tags": [],
+    "settings": [
+      {
+        "id": "x",
+        "name": "X position",
+        "type": "integer"
+      },
+      {
+        "id": "y",
+        "name": "Y position",
+        "type": "integer"
+      },
+      {
+        "id": "library",
+        "name": "Place sprites from library at random position",
+        "type": "boolean"
+      },
+      {
+        "id": "duplicate",
+        "name": "Position for duplicated sprites",
+        "type": "select"
+      }
+    ],
+    "hasUserstyle": false,
+    "hasIcon": false
+  },
+  {
+    "id": "data-category-tweaks-v2",
+    "name": "Data category tweaks",
+    "description": "Provides tweaks for the Data (\"Variables\") block category.",
+    "editorOnly": true,
+    "credits": [
+      {
+        "name": "GarboMuffin"
+      }
+    ],
+    "tags": [
+      "recommended"
+    ],
+    "settings": [
+      {
+        "id": "separateListCategory",
+        "name": "Separate List Category",
+        "type": "boolean"
+      },
+      {
+        "id": "separateLocalVariables",
+        "name": "Separate Sprite-only Variables",
+        "type": "boolean"
+      },
+      {
+        "id": "moveReportersDown",
+        "name": "Move data blocks above variables list",
+        "type": "boolean"
+      }
+    ],
+    "hasUserstyle": false,
+    "hasIcon": false
+  },
+  {
+    "id": "debugger",
+    "name": "Debugger",
+    "description": "Adds a new \"debugger\" window to the editor. Allows for logging into the \"Logs\" tab of the debugger window using the \"log\", \"warn\" and \"error\" blocks. The \"breakpoint\" block will pause the project when executed. All running stacks of blocks can be viewed in the \"Threads\" tab of the debugger window, and when paused the \"Step\" button can be used to execute the next block. A graph of frames per second and number of clones can be viewed in the \"Performance\" tab. Allows for timing sections of your code with the \"start timing\" and \"stop timing\" block. Timing results and more are accessible from the \"Timing\" tab.",
+    "editorOnly": true,
+    "credits": [
+      {
+        "name": "Tacodiva",
+        "link": "https://scratch.mit.edu/users/Tacodiva7729/"
+      },
+      {
+        "name": "GarboMuffin"
+      },
+      {
+        "name": "GrahamSH"
+      },
+      {
+        "name": "TheColaber"
+      },
+      {
+        "name": "retronbv"
+      },
+      {
+        "name": "Chrome_Cat",
+        "link": "https://scratch.mit.edu/users/Chrome_Cat/"
+      }
+    ],
+    "tags": [
+      "new"
+    ],
+    "settings": [
+      {
+        "id": "log_clear_greenflag",
+        "name": "Clear logs on green flag",
+        "type": "boolean"
+      },
+      {
+        "id": "log_greenflag",
+        "name": "Log green flag clicks",
+        "type": "boolean"
+      },
+      {
+        "id": "log_clone_create",
+        "name": "Log clone creation",
+        "type": "boolean"
+      },
+      {
+        "id": "log_failed_clone_creation",
+        "name": "Log when clone limit exceeded",
+        "type": "boolean"
+      },
+      {
+        "id": "log_broadcasts",
+        "name": "Log broadcasts",
+        "type": "boolean"
+      },
+      {
+        "id": "log_max_list_length",
+        "name": "Log when max list length exceeded",
+        "type": "boolean"
+      },
+      {
+        "id": "log_invalid_cloud_data",
+        "name": "Log invalid cloud variable values",
+        "type": "boolean"
+      },
+      {
+        "id": "fancy_graphs",
+        "name": "Animated graphs (may affect performance)",
+        "type": "boolean"
+      },
+      {
+        "id": "auto_stop_timing",
+        "name": "Stop previous timing on start timing",
+        "type": "boolean"
+      },
+      {
+        "id": "show_ratio_time",
+        "name": "Ratio Time instead of Percentage Time",
+        "type": "boolean"
+      }
+    ],
+    "hasUserstyle": true,
+    "hasIcon": false
+  },
+  {
+    "id": "editor-devtools",
+    "name": "Developer tools",
+    "description": "Adds new menu options to the editor: copy/paste blocks, better clean up, and more!",
+    "editorOnly": true,
+    "credits": [
+      {
+        "name": "griffpatch"
+      }
+    ],
+    "tags": [
+      "recommended"
+    ],
+    "settings": [
+      {
+        "id": "enableCleanUpPlus",
+        "name": "Enhance \"Clean up Blocks\"",
+        "type": "boolean"
+      },
+      {
+        "id": "enablePasteBlocksAtMouse",
+        "name": "Paste blocks at mouse cursor",
+        "type": "boolean"
+      }
+    ],
+    "hasUserstyle": false,
+    "hasIcon": false
+  },
+  {
+    "id": "tw-disable-cloud-variables",
+    "name": "Disable cloud variables",
+    "description": "Disable cloud variables by default. You can still re-enable them using the Edit > Enable cloud variables menu.",
+    "editorOnly": false,
+    "credits": [],
+    "tags": [
+      "danger"
+    ],
+    "settings": [],
+    "hasUserstyle": false,
+    "hasIcon": false
+  },
+  {
+    "id": "tw-disable-compiler",
+    "name": "Disable compiler in editor",
+    "description": "Turns off the compiler by default in the script editor. It can still be manually enabled through the \"Advanced\" menu bar button.",
+    "editorOnly": true,
+    "credits": [],
+    "tags": [
+      "danger"
+    ],
+    "settings": [],
+    "hasUserstyle": false,
+    "hasIcon": false
+  },
+  {
+    "id": "tw-disable-vibration",
+    "name": "Disable vibrations",
+    "description": "Prevents the vibration and gamepad extensions from causing vibrations.",
+    "editorOnly": false,
+    "credits": [],
+    "tags": [
+      "danger"
+    ],
+    "settings": [],
+    "hasUserstyle": false,
+    "hasIcon": false
+  },
+  {
+    "id": "editor-stage-left",
+    "name": "Display stage on left side",
+    "description": "Moves the stage to the left side of the editor, like in Scratch 2.0.",
+    "editorOnly": false,
+    "credits": [
+      {
+        "name": "NitroCipher/ZenithRogue"
+      }
+    ],
+    "tags": [
+      "theme"
+    ],
+    "settings": [],
+    "hasUserstyle": true,
+    "hasIcon": false
+  },
+  {
+    "id": "no-script-bumping",
+    "name": "Do not automatically space overlapping scripts",
+    "description": "Allows scripts to be moved and modified without causing overlapping scripts to move around.",
+    "editorOnly": true,
+    "credits": [
+      {
+        "name": "GarboMuffin"
+      }
+    ],
+    "tags": [],
+    "settings": [],
+    "hasUserstyle": false,
+    "hasIcon": false
+  },
+  {
+    "id": "disable-paste-offset",
+    "name": "Do not shift pasted items",
+    "description": "Paste copied items at their original position instead of shifted slightly in the costume editor.",
+    "editorOnly": true,
+    "credits": [
+      {
+        "name": "GarboMuffin"
+      }
+    ],
+    "tags": [],
+    "settings": [],
+    "hasUserstyle": false,
+    "hasIcon": false
+  },
+  {
+    "id": "block-duplicate",
+    "name": "Duplicate script with Alt key",
+    "description": "Quickly duplicate a script by dragging it while holding the Alt key. Hold Ctrl as well to only duplicate a single block instead of the entire stack attached below it.",
+    "editorOnly": true,
+    "credits": [
+      {
+        "name": "GarboMuffin"
+      }
+    ],
+    "tags": [],
+    "settings": [],
+    "hasUserstyle": false,
+    "hasIcon": false
+  },
+  {
+    "id": "editor-comment-previews",
+    "name": "Editor comment previews",
+    "description": "Allows you to preview the contents of comments by hovering over collapsed comments and blocks. You can use this to view comments that are off-screen, identify a loop block from the bottom by its preview, fit many long comments in a small space, and more.",
+    "editorOnly": true,
+    "credits": [
+      {
+        "name": "lisa_wolfgang",
+        "link": "https://scratch.mit.edu/users/lisa_wolfgang/"
+      },
+      {
+        "name": "GarboMuffin"
+      }
+    ],
+    "tags": [],
+    "settings": [
+      {
+        "id": "hover-view",
+        "name": "Hover collapsed comments to preview",
+        "type": "boolean"
+      },
+      {
+        "id": "hover-view-block",
+        "name": "Hover blocks to preview attached comments",
+        "type": "boolean"
+      },
+      {
+        "id": "hover-view-procedure",
+        "name": "Hover custom blocks to preview definition comments",
+        "type": "boolean"
+      },
+      {
+        "id": "delay",
+        "name": "Delay duration",
+        "type": "select"
+      },
+      {
+        "id": "follow-mouse",
+        "name": "Follow mouse",
+        "type": "boolean"
+      },
+      {
+        "id": "reduce-transparency",
+        "name": "Reduce transparency",
+        "type": "boolean"
+      },
+      {
+        "id": "reduce-animation",
+        "name": "Reduce animation",
+        "type": "boolean"
+      }
+    ],
+    "hasUserstyle": true,
+    "hasIcon": false
+  },
+  {
+    "id": "find-bar",
+    "name": "Editor find bar",
+    "description": "Adds a find bar to find and jump to scripts, costumes and sounds next to the sounds tab. Use Ctrl+Left and Ctrl+Right in the code area to navigate to previous or next visited position after using the find bar.",
+    "editorOnly": true,
+    "credits": [
+      {
+        "name": "griffpatch"
+      },
+      {
+        "name": "TheColaber",
+        "link": "https://scratch.mit.edu/users/thecolaber/"
+      }
+    ],
+    "tags": [
+      "recommended"
+    ],
+    "settings": [],
+    "hasUserstyle": true,
+    "hasIcon": false
+  },
+  {
+    "id": "editor-sounds",
+    "name": "Editor sound effects",
+    "description": "Plays sound effects when you connect or delete blocks.",
+    "editorOnly": true,
+    "credits": [
+      {
+        "name": "GarboMuffin"
+      }
+    ],
+    "tags": [],
+    "settings": [],
+    "hasUserstyle": false,
+    "hasIcon": false
+  },
+  {
+    "id": "fullscreen",
+    "name": "Enhanced full screen",
+    "description": "Fixes some undesired effects in the project player's full screen mode, opens it in your browser's full screen mode, and hides the green flag toolbar.",
+    "editorOnly": false,
+    "credits": [
+      {
+        "name": "lisa_wolfgang",
+        "link": "https://scratch.mit.edu/users/lisa_wolfgang/"
+      }
+    ],
+    "tags": [
+      "beta"
+    ],
+    "settings": [
+      {
+        "id": "browserFullscreen",
+        "name": "Open full screen project player in full screen browser mode",
+        "type": "boolean"
+      },
+      {
+        "id": "toolbar",
+        "name": "Toolbar visibility",
+        "type": "select"
+      }
+    ],
+    "hasUserstyle": true,
+    "hasIcon": false
+  },
+  {
+    "id": "editor-extra-keys",
+    "name": "Extra key options",
+    "description": "Adds more keys to the \"key () pressed?\" and \"when () key pressed\" block dropdowns, such as enter, dot, comma, and more. These keys will work even for users who do not have this addon.",
+    "editorOnly": true,
+    "credits": [
+      {
+        "name": "Tacodiva",
+        "link": "https://scratch.mit.edu/users/Tacodiva7729/"
+      }
+    ],
+    "tags": [],
+    "settings": [
+      {
+        "id": "experimentalKeys",
+        "name": "Show experimental keys",
+        "type": "boolean"
+      },
+      {
+        "id": "shiftKeys",
+        "name": "Show Shift keys",
+        "type": "boolean"
+      },
+      {
+        "id": "twKeys",
+        "name": "Show TurboWarp keys",
+        "type": "boolean"
+      }
+    ],
+    "hasUserstyle": false,
+    "hasIcon": false
+  },
+  {
+    "id": "drag-drop",
+    "name": "File drag and drop",
+    "description": "Lets you drag images and sounds from your file manager into the sprite pane or costume/sound list. You can also drag text files into lists or \"ask and wait\" question inputs.",
+    "editorOnly": false,
+    "credits": [
+      {
+        "name": "Sheep_maker"
+      }
+    ],
+    "tags": [
+      "recommended"
+    ],
+    "settings": [
+      {
+        "id": "use-hd-upload",
+        "name": "Use HD uploads",
+        "type": "boolean"
+      }
+    ],
+    "hasUserstyle": false,
+    "hasIcon": false
+  },
+  {
+    "id": "gamepad",
+    "name": "Gamepad support",
+    "description": "Interact with projects using a USB or Bluetooth controller/gamepad.",
+    "editorOnly": false,
+    "credits": [
+      {
+        "name": "GarboMuffin"
+      }
+    ],
+    "tags": [],
+    "settings": [
+      {
+        "id": "hide",
+        "name": "Hide settings button when no controllers detected",
+        "type": "boolean"
+      }
+    ],
+    "hasUserstyle": true,
+    "hasIcon": false
+  },
+  {
+    "id": "block-cherry-picking",
+    "name": "Grab single block with Ctrl key",
+    "description": "Adds the ability to drag a single block out of the middle of a script (instead of the entire stack attached below it) while holding the Ctrl key.",
+    "editorOnly": true,
+    "credits": [
+      {
+        "name": "lisa_wolfgang",
+        "link": "https://scratch.mit.edu/users/lisa_wolfgang/"
+      },
+      {
+        "name": "GarboMuffin"
+      }
+    ],
+    "tags": [],
+    "settings": [
+      {
+        "id": "invertDrag",
+        "name": "Flip controls",
+        "type": "boolean"
+      }
+    ],
+    "hasUserstyle": false,
+    "hasIcon": false
+  },
+  {
+    "id": "better-img-uploads",
+    "name": "HD image uploads",
+    "description": "Adds a new button above the \"upload costume\" button that automatically converts uploaded bitmap images into SVG (vector) images to avoid losing quality.",
+    "editorOnly": true,
+    "credits": [
+      {
+        "name": "ErrorGamer2000",
+        "link": "https://scratch.mit.edu/users/ErrorGamer2000/"
+      },
+      {
+        "name": "GarboMuffin"
+      },
+      {
+        "name": "World_Languages"
+      },
+      {
+        "name": "SheepTester",
+        "link": "https://scratch.mit.edu/users/Sheep_maker/"
+      }
+    ],
+    "tags": [
+      "beta"
+    ],
+    "settings": [
+      {
+        "id": "fitting",
+        "name": "Image sizing",
+        "type": "select"
+      }
+    ],
+    "hasUserstyle": true,
+    "hasIcon": true
+  },
+  {
+    "id": "color-picker",
+    "name": "Hex color picker",
+    "description": "Adds hex code inputs to color pickers.",
+    "editorOnly": true,
+    "credits": [
+      {
+        "name": "Richie Bendall"
+      },
+      {
+        "name": "apple502j"
+      }
+    ],
+    "tags": [
+      "recommended"
+    ],
+    "settings": [],
+    "hasUserstyle": true,
+    "hasIcon": false
+  },
+  {
+    "id": "tw-remove-backpack",
+    "name": "Hide backpack",
+    "description": "Removes the backpack feature from the editor.",
+    "editorOnly": false,
+    "credits": [],
+    "tags": [
+      "danger"
+    ],
+    "settings": [],
+    "hasUserstyle": true,
+    "hasIcon": false
+  },
+  {
+    "id": "hide-delete-button",
+    "name": "Hide delete button",
+    "description": "Hides delete button (trash can icon) from sprites, costumes and sounds. They can still be deleted using the right click context menu.",
+    "editorOnly": false,
+    "credits": [],
+    "tags": [],
+    "settings": [
+      {
+        "id": "sprites",
+        "name": "Sprites",
+        "type": "boolean"
+      },
+      {
+        "id": "costumes",
+        "name": "Costumes and backdrops",
+        "type": "boolean"
+      },
+      {
+        "id": "sounds",
+        "name": "Sounds",
+        "type": "boolean"
+      }
+    ],
+    "hasUserstyle": true,
+    "hasIcon": false
+  },
+  {
+    "id": "hide-new-variables",
+    "name": "Hide new variables",
+    "description": "Do not automatically show monitors for newly created variables or lists.",
+    "editorOnly": true,
+    "credits": [
+      {
+        "name": "GarboMuffin"
+      }
+    ],
+    "tags": [],
+    "settings": [],
+    "hasUserstyle": false,
+    "hasIcon": false
+  },
+  {
+    "id": "hide-stage",
+    "name": "Hide stage and sprite pane",
+    "description": "Adds a button next to the \"small stage\" and \"large stage\" buttons that hides the stage and the sprite pane, making the code area much larger.",
+    "editorOnly": true,
+    "credits": [
+      {
+        "name": "Maximouse",
+        "link": "https://scratch.mit.edu/users/Maximouse/"
+      }
+    ],
+    "tags": [],
+    "settings": [],
+    "hasUserstyle": true,
+    "hasIcon": true
+  },
+  {
+    "id": "middle-click-popup",
+    "name": "Insert blocks by name",
+    "description": "Middle or shift-click the code area, or press Ctrl+Space to bring up a block search window. Type block names (or parts of them) and drag them into the code area to add them to your project. The menu can be navigated with the arrow keys and Enter and supports autocompleting with Tab. To prevent the menu from closing, hold Shift while dragging blocks out of it.",
+    "editorOnly": true,
+    "credits": [
+      {
+        "name": "Tacodiva",
+        "link": "https://scratch.mit.edu/users/Tacodiva7729/"
+      },
+      {
+        "name": "griffpatch"
+      },
+      {
+        "name": "TheColaber",
+        "link": "https://scratch.mit.edu/users/TheColaber/"
+      },
+      {
+        "name": "CST1229",
+        "link": "https://scratch.mit.edu/users/CST1229/"
+      }
+    ],
+    "tags": [
+      "recommended"
+    ],
+    "settings": [
+      {
+        "id": "popup_scale",
+        "name": "Popup Block Size",
+        "type": "integer"
+      },
+      {
+        "id": "popup_width",
+        "name": "Popup Width",
+        "type": "integer"
+      },
+      {
+        "id": "popup_max_height",
+        "name": "Popup Maximum Height",
+        "type": "integer"
+      }
+    ],
+    "hasUserstyle": true,
+    "hasIcon": false
+  },
+  {
+    "id": "jump-to-def",
+    "name": "Jump to custom block definition",
+    "description": "Allows you to jump to a custom block's definition using the middle mouse button or Shift+Click on the block.",
+    "editorOnly": false,
+    "credits": [
+      {
+        "name": "griffpatch"
+      }
+    ],
+    "tags": [
+      "recommended"
+    ],
+    "settings": [],
+    "hasUserstyle": false,
+    "hasIcon": false
+  },
+  {
+    "id": "tw-straighten-comments",
+    "name": "Keep block comment connections straight",
+    "description": "Forces block comments to always be connected to their source block by a horizontal straight line, not at an angle.",
+    "editorOnly": true,
+    "credits": [
+      {
+        "name": "lisa_wolfgang",
+        "link": "https://scratch.mit.edu/users/lisa_wolfgang/"
+      }
+    ],
+    "tags": [],
+    "settings": [],
+    "hasUserstyle": false,
+    "hasIcon": false
+  },
+  {
+    "id": "mouse-pos",
+    "name": "Mouse position display",
+    "description": "Displays your mouse x/y position above the stage in the editor.",
+    "editorOnly": true,
+    "credits": [
+      {
+        "name": "Jeffalo"
+      }
+    ],
+    "tags": [
+      "recommended"
+    ],
+    "settings": [],
+    "hasUserstyle": true,
+    "hasIcon": false
+  },
+  {
+    "id": "move-to-top-bottom",
+    "name": "Move costume to top or bottom",
+    "description": "Adds options to the right click context menu for costumes and sounds to move them to the top or the bottom of the list.",
+    "editorOnly": true,
+    "credits": [],
+    "tags": [],
+    "settings": [],
+    "hasUserstyle": false,
+    "hasIcon": false
+  },
+  {
+    "id": "move-to-top-layer",
+    "name": "Move sprite to front layer",
+    "description": "Shift+Click a sprite within the sprite pane to move it to the front (top layer) of the stage.",
+    "editorOnly": true,
+    "credits": [
+      {
+        "name": "Norbiros",
+        "link": "https://scratch.mit.edu/users/Norbir/"
+      },
+      {
+        "name": "s_federici",
+        "link": "https://scratch.mit.edu/users/s_federici/"
+      }
+    ],
+    "tags": [],
+    "settings": [],
+    "hasUserstyle": false,
+    "hasIcon": false
+  },
+  {
+    "id": "expanded-backpack",
+    "name": "Multiple rows in backpack",
+    "description": "Arranges the contents of the editor backpack into an expandable two-way grid, similar to the costume library and increases the size of certain thumbnails.",
+    "editorOnly": false,
+    "credits": [
+      {
+        "name": "pumpkinhasapatch"
+      }
+    ],
+    "tags": [],
+    "settings": [
+      {
+        "id": "rows",
+        "name": "Number of displayed rows",
+        "type": "integer"
+      },
+      {
+        "id": "upscale",
+        "name": "Larger costume and script thumbnails",
+        "type": "boolean"
+      }
+    ],
+    "hasUserstyle": true,
+    "hasIcon": false
+  },
+  {
+    "id": "mute-project",
+    "name": "Muted project player mode",
+    "description": "Ctrl+Click the green flag to mute/unmute the project.",
+    "editorOnly": false,
+    "credits": [
+      {
+        "name": "TheColaber",
+        "link": "https://scratch.mit.edu/users/TheColaber/"
+      }
+    ],
+    "tags": [
+      "recommended"
+    ],
+    "settings": [],
+    "hasUserstyle": false,
+    "hasIcon": false
+  },
+  {
+    "id": "disable-stage-drag-select",
+    "name": "Non-draggable sprites in editor",
+    "description": "Removes the ability to drag sprites around on the stage in the editor, except those explicitly set as draggable. Hold Shift while dragging a sprite to move it normally.",
+    "editorOnly": true,
+    "credits": [
+      {
+        "name": "Chrome_Cat",
+        "link": "https://scratch.mit.edu/users/Chrome_Cat/"
+      },
+      {
+        "name": "GarboMuffin"
+      },
+      {
+        "name": "Mr_MPH",
+        "link": "https://scratch.mit.edu/users/Mr_MPH/"
+      }
+    ],
+    "tags": [],
+    "settings": [
+      {
+        "id": "drag_while_stopped",
+        "name": "Allow dragging while project is stopped",
+        "type": "boolean"
+      }
+    ],
+    "hasUserstyle": false,
+    "hasIcon": false
+  },
+  {
+    "id": "onion-skinning",
+    "name": "Onion skinning",
+    "description": "Shows transparent overlays of previous or next costumes when editing a costume. Controlled by buttons under the costume editor by the zoom buttons.",
+    "editorOnly": true,
+    "credits": [
+      {
+        "name": "GarboMuffin"
+      }
+    ],
+    "tags": [
+      "recommended"
+    ],
+    "settings": [
+      {
+        "id": "default",
+        "name": "Enable by default",
+        "type": "boolean"
+      },
+      {
+        "id": "previous",
+        "name": "Default previous costumes",
+        "type": "integer"
+      },
+      {
+        "id": "next",
+        "name": "Default next costumes",
+        "type": "integer"
+      },
+      {
+        "id": "opacity",
+        "name": "Opacity (%)",
+        "type": "integer"
+      },
+      {
+        "id": "opacityStep",
+        "name": "Opacity Step (%)",
+        "type": "integer"
+      },
+      {
+        "id": "layering",
+        "name": "Default layering",
+        "type": "select"
+      },
+      {
+        "id": "mode",
+        "name": "Default mode",
+        "type": "select"
+      },
+      {
+        "id": "beforeTint",
+        "name": "Previous costume tint",
+        "type": "color"
+      },
+      {
+        "id": "afterTint",
+        "name": "Next costume tint",
+        "type": "color"
+      }
+    ],
+    "hasUserstyle": true,
+    "hasIcon": false
+  },
+  {
+    "id": "paint-by-default",
+    "name": "Paint costume by default",
+    "description": "Changes the default action of \"Choose a Sprite/Costume/Backdrop/Sound\" buttons, which open the library by default.",
+    "editorOnly": true,
+    "credits": [
+      {
+        "name": "GarboMuffin"
+      }
+    ],
+    "tags": [
+      "recommended"
+    ],
+    "settings": [
+      {
+        "id": "sprite",
+        "name": "Add sprite",
+        "type": "select"
+      },
+      {
+        "id": "costume",
+        "name": "Add costume",
+        "type": "select"
+      },
+      {
+        "id": "backdrop",
+        "name": "Add backdrop",
+        "type": "select"
+      },
+      {
+        "id": "sound",
+        "name": "Add sound",
+        "type": "select"
+      }
+    ],
+    "hasUserstyle": false,
+    "hasIcon": false
+  },
+  {
+    "id": "pause",
+    "name": "Pause button",
+    "description": "Adds a button to pause the project next to the green flag.",
+    "editorOnly": false,
+    "credits": [
+      {
+        "name": "Jeffalo"
+      },
+      {
+        "name": "GarboMuffin"
+      }
+    ],
+    "tags": [
+      "recommended"
+    ],
+    "settings": [],
+    "hasUserstyle": true,
+    "hasIcon": false
+  },
+  {
+    "id": "pick-colors-from-stage",
+    "name": "Pick colors on stage with eyedropper",
+    "description": "Allows the eyedropper in the costume editor to also pick colors from the stage.",
+    "editorOnly": true,
+    "credits": [
+      {
+        "name": "GarboMuffin"
+      }
+    ],
+    "tags": [],
+    "settings": [],
+    "hasUserstyle": true,
+    "hasIcon": false
+  },
+  {
+    "id": "mediarecorder",
+    "name": "Project video recorder",
+    "description": "Adds a \"start recording\" button to the editor menu bar that allows you to record the project's stage.",
+    "editorOnly": false,
+    "credits": [],
+    "tags": [
+      "recommended"
+    ],
+    "settings": [],
+    "hasUserstyle": true,
+    "hasIcon": false
+  },
+  {
+    "id": "vol-slider",
+    "name": "Project volume slider",
+    "description": "Adds a volume slider next to the green flag controls.",
+    "editorOnly": false,
+    "credits": [
+      {
+        "name": "samq64",
+        "link": "https://scratch.mit.edu/users/samq64/"
+      },
+      {
+        "name": "GarboMuffin"
+      },
+      {
+        "name": "DNin01"
+      }
+    ],
+    "tags": [
+      "recommended"
+    ],
+    "settings": [
+      {
+        "id": "defVol",
+        "name": "Default volume",
+        "type": "integer"
+      },
+      {
+        "id": "always",
+        "name": "Always show slider",
+        "type": "boolean"
+      }
+    ],
+    "hasUserstyle": true,
+    "hasIcon": false
+  },
+  {
+    "id": "reorder-custom-inputs",
+    "name": "Rearrangeable custom block inputs",
+    "description": "Allows rearranging custom block parameters on the \"Make a block\" screen.",
+    "editorOnly": true,
+    "credits": [
+      {
+        "name": "Chrome_Cat",
+        "link": "https://scratch.mit.edu/users/Chrome_Cat/"
+      }
+    ],
+    "tags": [
+      "recommended"
+    ],
+    "settings": [
+      {
+        "id": "InsertInputsAfter",
+        "name": "Insert new inputs after selected input",
+        "type": "boolean"
+      }
+    ],
+    "hasUserstyle": true,
+    "hasIcon": false
+  },
+  {
+    "id": "remove-curved-stage-border",
+    "name": "Remove curved stage border",
+    "description": "Removes the curved border around the stage, allowing you to see the corners.",
+    "editorOnly": false,
+    "credits": [
+      {
+        "name": "Tacodiva",
+        "link": "https://scratch.mit.edu/users/Tacodiva7729/"
+      }
+    ],
+    "tags": [
+      "theme"
+    ],
+    "settings": [],
+    "hasUserstyle": true,
+    "hasIcon": false
+  },
+  {
+    "id": "tw-remove-feedback",
+    "name": "Remove feedback button",
+    "description": "Removes the feedback button from the menu bar.",
+    "editorOnly": false,
+    "credits": [],
+    "tags": [
+      "danger"
+    ],
+    "settings": [],
+    "hasUserstyle": true,
+    "hasIcon": false
+  },
+  {
+    "id": "rename-broadcasts",
+    "name": "Rename broadcasts",
+    "description": "Adds an option to rename broadcast messages in the broadcast blocks' dropdowns.",
+    "editorOnly": true,
+    "credits": [
+      {
+        "name": "TheColaber",
+        "link": "https://scratch.mit.edu/users/TheColaber"
+      },
+      {
+        "name": "GarboMuffin"
+      }
+    ],
+    "tags": [],
+    "settings": [],
+    "hasUserstyle": false,
+    "hasIcon": false
+  },
+  {
+    "id": "editor-buttons-reverse-order",
+    "name": "Reverse order of project controls",
+    "description": "Moves the green flag and stop buttons to the right and the full screen button to the left, like in Scratch 2.0.",
+    "editorOnly": false,
+    "credits": [],
+    "tags": [
+      "theme"
+    ],
+    "settings": [],
+    "hasUserstyle": true,
+    "hasIcon": false
+  },
+  {
+    "id": "editor-stepping",
+    "name": "Running block border",
+    "description": "Adds a colored highlight to the blocks that are currently being executed in a project.",
+    "editorOnly": true,
+    "credits": [],
+    "tags": [],
+    "settings": [
+      {
+        "id": "highlight-color",
+        "name": "Highlight color",
+        "type": "color"
+      }
+    ],
+    "hasUserstyle": false,
+    "hasIcon": false
+  },
+  {
+    "id": "blocks2image",
+    "name": "Save blocks as image",
+    "description": "Right click the code area to export blocks as SVG/PNG images.",
+    "editorOnly": true,
+    "credits": [
+      {
+        "name": "summerscar"
+      }
+    ],
+    "tags": [],
+    "settings": [],
+    "hasUserstyle": false,
+    "hasIcon": false
+  },
+  {
+    "id": "search-sprites",
+    "name": "Search box in sprite pane",
+    "description": "Adds a search box to the sprite pane to search for sprites by name.",
+    "editorOnly": true,
+    "credits": [
+      {
+        "name": "BarelySmooth",
+        "link": "https://scratch.mit.edu/users/BarelySmooth/"
+      },
+      {
+        "name": "GarboMuffin"
+      }
+    ],
+    "tags": [],
+    "settings": [],
+    "hasUserstyle": true,
+    "hasIcon": false
+  },
+  {
+    "id": "paint-skew",
+    "name": "Skewing in costume editor",
+    "description": "Hold Ctrl while scaling an object on its sides to skew it. Hold Alt while skewing an object to skew it from its center.",
+    "editorOnly": true,
+    "credits": [
+      {
+        "name": "CST1229",
+        "link": "https://scratch.mit.edu/users/CST1229/"
+      }
+    ],
+    "tags": [],
+    "settings": [],
+    "hasUserstyle": false,
+    "hasIcon": false
+  },
+  {
+    "id": "script-snap",
+    "name": "Snap scripts to grid",
+    "description": "Drag a script to automatically align its position to the code area dots.",
+    "editorOnly": true,
+    "credits": [
+      {
+        "name": "CST1229",
+        "link": "https://scratch.mit.edu/users/CST1229/"
+      },
+      {
+        "name": "TheColaber",
+        "link": "https://scratch.mit.edu/users/TheColaber/"
+      },
+      {
+        "name": "lisa_wolfgang",
+        "link": "https://scratch.mit.edu/users/lisa_wolfgang/"
+      }
+    ],
+    "tags": [],
+    "settings": [
+      {
+        "id": "grid",
+        "name": "Grid size (px)",
+        "type": "integer"
+      }
+    ],
+    "hasUserstyle": false,
+    "hasIcon": false
+  },
+  {
+    "id": "remove-sprite-confirm",
+    "name": "Sprite deletion confirmation",
+    "description": "Asks if you're sure when deleting a sprite inside a project.",
+    "editorOnly": true,
+    "credits": [],
+    "tags": [
+      "recommended"
+    ],
+    "settings": [],
+    "hasUserstyle": false,
+    "hasIcon": false
+  },
+  {
+    "id": "folders",
+    "name": "Sprite folders",
+    "description": "Adds folders to the sprite pane, as well as costume and sound lists. To create a folder, right click any sprite and click \"create folder\". Click a folder to open or close it. Right click a sprite to see what folders you can move it to, or alternatively drag and drop it into an open folder. This feature works by adding \"[folderName]//\" at the beginning of the names for your sprites.",
+    "editorOnly": true,
+    "credits": [
+      {
+        "name": "GarboMuffin"
+      }
+    ],
+    "tags": [
+      "recommended"
+    ],
+    "settings": [],
+    "hasUserstyle": true,
+    "hasIcon": false
+  },
+  {
+    "id": "editor-square-inputs",
+    "name": "Square block inputs",
+    "description": "Makes certain block input types (such as text or color) rectangular instead of round, like in Scratch 2.0.",
+    "editorOnly": true,
+    "credits": [
+      {
+        "name": "CST1229",
+        "link": "https://scratch.mit.edu/users/CST1229/"
+      }
+    ],
+    "tags": [
+      "theme"
+    ],
+    "settings": [
+      {
+        "id": "text",
+        "name": "Text inputs",
+        "type": "boolean"
+      },
+      {
+        "id": "color",
+        "name": "Color inputs",
+        "type": "boolean"
+      },
+      {
+        "id": "number",
+        "name": "Number inputs",
+        "type": "boolean"
+      }
+    ],
+    "hasUserstyle": false,
+    "hasIcon": false
+  },
+  {
+    "id": "swap-local-global",
+    "name": "Switch variables between \"For all sprites\" and \"For this sprite only\"",
+    "description": "Adds more options when renaming an existing variable or list: allows changing between \"For all sprites\" and \"For this sprite only\" and whether variables are stored in the cloud. Also adds a new option when right clicking a variable/list to quickly change its scope.",
+    "editorOnly": true,
+    "credits": [
+      {
+        "name": "GarboMuffin"
+      }
+    ],
+    "tags": [],
+    "settings": [],
+    "hasUserstyle": true,
+    "hasIcon": false
+  },
+  {
+    "id": "columns",
+    "name": "Two-column category menu",
+    "description": "Splits the block category menu into two columns and moves it to the top of the block palette, like in Scratch 2.0.",
+    "editorOnly": true,
+    "credits": [
+      {
+        "name": "TheColaber",
+        "link": "https://scratch.mit.edu/TheColaber"
+      }
+    ],
+    "tags": [
+      "theme"
+    ],
+    "settings": [],
+    "hasUserstyle": true,
+    "hasIcon": false
+  },
+  {
+    "id": "variable-manager",
+    "name": "Variable manager",
+    "description": "Adds a tab next to \"sounds\" in the editor for easily updating variables and lists.",
+    "editorOnly": true,
+    "credits": [
+      {
+        "name": "Jeffalo"
+      },
+      {
+        "name": "GarboMuffin"
+      }
+    ],
+    "tags": [],
+    "settings": [],
+    "hasUserstyle": true,
+    "hasIcon": true
+  }
+]

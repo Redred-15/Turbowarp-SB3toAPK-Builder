@@ -1,0 +1,4 @@
+// 用 Gradle Wrapper 构建 Android WebView 壳工程的 apk
+plugins {
+    id 'com.android.application' version '8.7.3' apply false
+}

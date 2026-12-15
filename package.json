@@ -1,0 +1,63 @@
+{
+  "name": "turbowarp-sb3-2-apk-builder",
+  "productName": "Turbowarp-SB3-2-APK-Buider-By-REDRED-15",
+  "version": "1.1.0",
+  "description": "把 Scratch 作品打包成 Android apk",
+  "author": "REDRED",
+  "main": "src/main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win --x64"
+  },
+  "devDependencies": {
+    "electron": "^43.8.4",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "com.redred.sb3toapk",
+    "productName": "Turbowarp-SB3-2-APK-Buider-By-REDRED-15",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "src/**/*"
+    ],
+    "extraResources": [
+      {
+        "from": "template",
+        "to": "template",
+        "filter": [
+          "**/*",
+          "!**/build/**",
+          "!**/.gradle/**"
+        ]
+      },
+      {
+        "from": "data",
+        "to": "data"
+      }
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": ["x64"]
+        },
+        {
+          "target": "nsis",
+          "arch": ["x64"]
+        }
+      ],
+      "icon": "build/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "artifactName": "Turbowarp-SB3-2-APK-Buider-By-REDRED-15-Setup-${version}.${ext}"
+    },
+    "portable": {
+      "artifactName": "Turbowarp-SB3-2-APK-Buider-By-REDRED-15-${version}.${ext}"
+    }
+  }
+}
